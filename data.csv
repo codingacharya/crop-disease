@@ -1,0 +1,11 @@
+image_path,crop,disease,suggested_pesticide
+images/tomato_early_blight_01.jpg,Tomato,Early Blight,Chlorothalonil|Mancozeb
+images/tomato_late_blight_02.jpg,Tomato,Late Blight,Metalaxyl|Copper Oxychloride
+images/potato_early_blight_03.jpg,Potato,Early Blight,Azoxystrobin|Difenoconazole
+images/apple_scab_04.jpg,Apple,Apple Scab,Captan|Mancozeb
+images/grapes_powdery_mildew_05.jpg,Grapes,Powdery Mildew,Sulfur|Myclobutanil
+images/maize_leaf_spot_06.jpg,Maize,Leaf Spot,Carbendazim|Propiconazole
+images/rice_bacterial_blight_07.jpg,Rice,Bacterial Blight,Streptomycin|Copper Sulfate
+images/wheat_rust_08.jpg,Wheat,Leaf Rust,Triadimefon|Hexaconazole
+images/chili_anthracnose_09.jpg,Chili,Anthracnose,Copper Oxychloride|Azoxystrobin
+images/banana_sigatoka_10.jpg,Banana,Black Sigatoka,Propiconazole|Mancozeb
